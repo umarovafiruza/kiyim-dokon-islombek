@@ -1,0 +1,47 @@
+[
+  {
+    "id": "branch-1",
+    "name_uz": "Markaziy Filial — Shota Rustaveli",
+    "name_ru": "Центральный Филиал — Шота Руставели",
+    "address_uz": "Toshkent sh., Yakkasaroy tumani, Shota Rustaveli ko‘chasi, 45-uy",
+    "address_ru": "г. Ташкент, Яккасарайский район, ул. Шота Руставели, 45",
+    "landmark_uz": "Grand Mir mehmonxonasi yaqinida",
+    "landmark_ru": "Ориентир: гостиница Grand Mir",
+    "phone": "+998 71 200 44 88",
+    "working_hours": "10:00 – 22:00 (Dam olish kunlarisiz)",
+    "working_hours_ru": "10:00 – 22:00 (Без выходных)",
+    "lat": 41.2917,
+    "lng": 69.2618,
+    "map_url": "https://maps.google.com/maps?q=41.2917,69.2618&z=15&output=embed"
+  },
+  {
+    "id": "branch-2",
+    "name_uz": "Chilonzor Filiali — Qatortol",
+    "name_ru": "Чиланзарский Филиал — Катартал",
+    "address_uz": "Toshkent sh., Chilonzor tumani, Qatortol ko‘chasi, 28-uy",
+    "address_ru": "г. Ташкент, Чиланзарский район, ул. Катартал, 28",
+    "landmark_uz": "Qatortol Savdo Majmuasi ro‘parasi",
+    "landmark_ru": "Ориентир: ТЦ Катартал",
+    "phone": "+998 71 200 44 89",
+    "working_hours": "10:00 – 22:00 (Dam olish kunlarisiz)",
+    "working_hours_ru": "10:00 – 22:00 (Без выходных)",
+    "lat": 41.2825,
+    "lng": 69.2132,
+    "map_url": "https://maps.google.com/maps?q=41.2825,69.2132&z=15&output=embed"
+  },
+  {
+    "id": "branch-3",
+    "name_uz": "Yunusobod Filiali — Megaplanet",
+    "name_ru": "Юнусабадский Филиал — Мегапланет",
+    "address_uz": "Toshkent sh., Yunusobod tumani, Ahmad Donish ko‘chasi, 2B-uy",
+    "address_ru": "г. Ташкент, Юнусабадский район, ул. Ахмада Дониша, 2Б",
+    "landmark_uz": "Yunusobod metro bekati",
+    "landmark_ru": "Ориентир: станция метро Юнусабад",
+    "phone": "+998 71 200 44 90",
+    "working_hours": "10:00 – 22:00 (Dam olish kunlarisiz)",
+    "working_hours_ru": "10:00 – 22:00 (Без выходных)",
+    "lat": 41.3654,
+    "lng": 69.2882,
+    "map_url": "https://maps.google.com/maps?q=41.3654,69.2882&z=15&output=embed"
+  }
+]

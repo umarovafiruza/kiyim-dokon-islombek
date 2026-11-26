@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI-Kit & Dizayn Tizimi — ISLOMBEK ATELIER</title>
+  <link rel="stylesheet" href="../styles/main.css" />
+  <style>
+    .showcase-header {
+      padding-block: 40px 24px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 40px;
+    }
+    .showcase-section {
+      margin-bottom: 60px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .color-palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 16px;
+    }
+    .color-swatch-card {
+      background-color: var(--bg-surface);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+    .color-swatch-box {
+      height: 90px;
+      width: 100%;
+    }
+    .color-swatch-info {
+      padding: 12px;
+    }
+    .color-swatch-name {
+      font-weight: var(--font-weight-semibold);
+      font-size: var(--font-size-sm);
+      color: var(--text-primary);
+    }
+    .color-swatch-hex {
+      font-size: var(--font-size-xs);
+      color: var(--text-secondary);
+      font-family: monospace;
+      margin-top: 4px;
+    }
+    .component-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.4);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light);
+    }
+    .component-row-label {
+      width: 100%;
+      font-size: var(--font-size-xs);
+      font-weight: var(--font-weight-bold);
+      text-transform: uppercase;
+      letter-spacing: var(--letter-spacing-wider);
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="showcase-header">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <div>
+          <span class="badge badge-new" style="margin-bottom: 8px;">Dizayn Tizimi</span>
+          <h1>UI-Kit & Komponentlar</h1>
+          <p>Kiyim do‘koni uchun tasdiqlangan dizayn tokenlari va qayta ishlatiluvchi komponentlar.</p>
+        </div>
+        <a href="../index.html" class="btn btn-primary btn-sm">Asosiy Do‘konga O‘tish</a>
+      </div>
+    </header>
+
+    <!-- Color Tokens -->
+    <section class="showcase-section">
+      <h2 style="margin-bottom: 16px;">Ranglar Palitrasi</h2>
+      <div class="color-palette-grid">
+        <div class="color-swatch-card">
+          <div class="color-swatch-box" style="background-color: var(--bg-primary);"></div>
+          <div class="color-swatch-info"><div class="color-swatch-name">--bg-primary</div><div class="color-swatch-hex">#ECE9E6</div></div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="color-swatch-box" style="background-color: var(--bg-card);"></div>
+          <div class="color-swatch-info"><div class="color-swatch-name">--bg-card</div><div class="color-swatch-hex">#DDD9D5</div></div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="color-swatch-box" style="background-color: var(--bg-banner);"></div>
+          <div class="color-swatch-info"><div class="color-swatch-name">--bg-banner</div><div class="color-swatch-hex">#D7C7B3</div></div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="color-swatch-box" style="background-color: var(--text-primary);"></div>
+          <div class="color-swatch-info"><div class="color-swatch-name">--text-primary</div><div class="color-swatch-hex">#181818</div></div>
+        </div>
+        <div class="color-swatch-card">
+          <div class="color-swatch-box" style="background-color: var(--status-sale);"></div>
+          <div class="color-swatch-info"><div class="color-swatch-name">--status-sale</div><div class="color-swatch-hex">#B84A39</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buttons -->
+    <section class="showcase-section">
+      <h2 style="margin-bottom: 16px;">Tugmalar</h2>
+      <div class="component-row">
+        <button class="btn btn-primary">Primary Button</button>
+        <button class="btn btn-secondary">Secondary Button</button>
+        <button class="btn btn-outline">Outline Button</button>
+        <button class="btn btn-primary" disabled>Disabled</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

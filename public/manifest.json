@@ -1,0 +1,16 @@
+{
+  "name": "ISLOMBEK ATELIER",
+  "short_name": "ISLOMBEK",
+  "description": "Minimalist Casual & Streetwear Kiyim Do‘koni",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

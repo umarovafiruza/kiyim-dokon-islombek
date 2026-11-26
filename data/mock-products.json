@@ -1,0 +1,571 @@
+{
+  "categories": [
+    { "id": "all", "slug": "barchasi", "name_uz": "Barchasi", "name_ru": "Все" },
+    { "id": "new", "slug": "yangi", "name_uz": "Yangi", "name_ru": "Новинки" },
+    { "id": "hoodies", "slug": "xudilar", "name_uz": "Xudilar", "name_ru": "Худи" },
+    { "id": "tshirts", "slug": "futbolkalar", "name_uz": "Futbolkalar", "name_ru": "Футболки" },
+    { "id": "jackets", "slug": "kurtkalar", "name_uz": "Kurtkalar", "name_ru": "Куртки" },
+    { "id": "pants", "slug": "shimlar", "name_uz": "Shimlar", "name_ru": "Брюки" },
+    { "id": "sweaters", "slug": "sviterlar", "name_uz": "Sviterlar", "name_ru": "Свитера" },
+    { "id": "accessories", "slug": "aksessuarlar", "name_uz": "Aksessuarlar", "name_ru": "Аксессуары" }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "sku": "HD-OVR-01",
+      "slug": "oversize-heavy-hoodie",
+      "category_id": "hoodies",
+      "gender": "unisex",
+      "name_uz": "Oversize Heavy Qalin Xudi",
+      "name_ru": "Худи Оверсайз Heavy Fleece",
+      "description_uz": "100% paxta, 420 g/m² zichlikdagi yuqori sifatli mato. Ichki qismi yumshoq qoplamali, shaklini yo'qotmaydi.",
+      "description_ru": "100% плотный хлопок 420 г/м² с мягким начесом. Сохраняет идеальную форму оверсайз после стирок.",
+      "base_price": 490000,
+      "discount_price": 420000,
+      "rating": 4.9,
+      "review_count": 38,
+      "badge": "sale",
+      "is_new": true,
+      "is_bestseller": true,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-1-1",
+          "color_name_uz": "Bej / Och Qum",
+          "color_name_ru": "Бежевый / Песочный",
+          "color_hex": "#D8CFBC",
+          "sizes": [
+            { "size": "S", "stock_qty": 5 },
+            { "size": "M", "stock_qty": 8 },
+            { "size": "L", "stock_qty": 12 },
+            { "size": "XL", "stock_qty": 0 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=800&q=80"
+          ]
+        },
+        {
+          "id": "var-1-2",
+          "color_name_uz": "Qora / Grafik",
+          "color_name_ru": "Черный Графит",
+          "color_hex": "#222222",
+          "sizes": [
+            { "size": "S", "stock_qty": 3 },
+            { "size": "M", "stock_qty": 10 },
+            { "size": "L", "stock_qty": 6 },
+            { "size": "XL", "stock_qty": 4 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=800&q=80"
+          ]
+        },
+        {
+          "id": "var-1-3",
+          "color_name_uz": "Zaytun yashil",
+          "color_name_ru": "Оливковый",
+          "color_hex": "#556B2F",
+          "sizes": [
+            { "size": "S", "stock_qty": 0 },
+            { "size": "M", "stock_qty": 4 },
+            { "size": "L", "stock_qty": 7 },
+            { "size": "XL", "stock_qty": 2 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-2",
+      "sku": "TS-MIN-02",
+      "slug": "minimal-box-tee",
+      "category_id": "tshirts",
+      "gender": "unisex",
+      "name_uz": "Minimal Box Fit Futbolka",
+      "name_ru": "Футболка Boxy Fit Минимал",
+      "description_uz": "Zamonaviy keng yelkali boks fason, 240 g/m² premium supima paxta. Yozgi va kundalik uslub uchun ideal tanlov.",
+      "description_ru": "Плотный премиальный хлопок 240 г/м² с посадкой Boxy Fit. Не вытягивается по горловине.",
+      "base_price": 260000,
+      "discount_price": null,
+      "rating": 4.8,
+      "review_count": 52,
+      "badge": "new",
+      "is_new": true,
+      "is_bestseller": false,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-2-1",
+          "color_name_uz": "Sutrang Oq",
+          "color_name_ru": "Молочно-белый",
+          "color_hex": "#F3F0EA",
+          "sizes": [
+            { "size": "S", "stock_qty": 14 },
+            { "size": "M", "stock_qty": 20 },
+            { "size": "L", "stock_qty": 18 },
+            { "size": "XL", "stock_qty": 10 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=800&q=80"
+          ]
+        },
+        {
+          "id": "var-2-2",
+          "color_name_uz": "To'q Kulrang",
+          "color_name_ru": "Антрацит",
+          "color_hex": "#404040",
+          "sizes": [
+            { "size": "S", "stock_qty": 9 },
+            { "size": "M", "stock_qty": 15 },
+            { "size": "L", "stock_qty": 0 },
+            { "size": "XL", "stock_qty": 7 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-3",
+      "sku": "JK-BOM-03",
+      "slug": "wool-blend-bomber-jacket",
+      "category_id": "jackets",
+      "gender": "men",
+      "name_uz": "Jun Aralashmali Bomber Kurtka",
+      "name_ru": "Шерстяной Бомбер Премиум",
+      "description_uz": "Yumshoq jun aralashmali matodan tikilgan, qulay astarli va mustahkam metall zamokli klassik minimalist bomber.",
+      "description_ru": "Классический минималистичный бомбер из шерстяного бленда с атласной подкладкой и металлической молнией.",
+      "base_price": 890000,
+      "discount_price": 750000,
+      "rating": 5.0,
+      "review_count": 19,
+      "badge": "sale",
+      "is_new": false,
+      "is_bestseller": true,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-3-1",
+          "color_name_uz": "To'q Qora",
+          "color_name_ru": "Глубокий черный",
+          "color_hex": "#1A1A1A",
+          "sizes": [
+            { "size": "M", "stock_qty": 4 },
+            { "size": "L", "stock_qty": 6 },
+            { "size": "XL", "stock_qty": 3 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1548883354-7622d03aca27?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=80"
+          ]
+        },
+        {
+          "id": "var-3-2",
+          "color_name_uz": "To'q Ko'k (Navy)",
+          "color_name_ru": "Темно-синий Navy",
+          "color_hex": "#1B263B",
+          "sizes": [
+            { "size": "S", "stock_qty": 2 },
+            { "size": "M", "stock_qty": 5 },
+            { "size": "L", "stock_qty": 4 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1548883354-7622d03aca27?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-4",
+      "sku": "PT-PLEAT-04",
+      "slug": "relaxed-pleated-trousers",
+      "category_id": "pants",
+      "gender": "unisex",
+      "name_uz": "Erkin Bichimdagi Pleat Shim",
+      "name_ru": "Свободные Брюки со Складками",
+      "description_uz": "Zamonaviy keng bichimli, bel qismida qatlamali (pleated) klassik-smart shim. Poyabzal yoki krossovka bilan kiyishga mos.",
+      "description_ru": "Элегантные свободные брюки со стрелками. Идеально драпируются и подходят под кеды и оксфорды.",
+      "base_price": 460000,
+      "discount_price": null,
+      "rating": 4.7,
+      "review_count": 27,
+      "badge": null,
+      "is_new": true,
+      "is_bestseller": false,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-4-1",
+          "color_name_uz": "Mox Kulrang",
+          "color_name_ru": "Серый Меланж",
+          "color_hex": "#8A8D8F",
+          "sizes": [
+            { "size": "S", "stock_qty": 6 },
+            { "size": "M", "stock_qty": 9 },
+            { "size": "L", "stock_qty": 11 },
+            { "size": "XL", "stock_qty": 0 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1517445312882-bc9910d016b7?auto=format&fit=crop&w=800&q=80"
+          ]
+        },
+        {
+          "id": "var-4-2",
+          "color_name_uz": "Kofe Rangi",
+          "color_name_ru": "Шоколадный",
+          "color_hex": "#3D2E24",
+          "sizes": [
+            { "size": "S", "stock_qty": 5 },
+            { "size": "M", "stock_qty": 7 },
+            { "size": "L", "stock_qty": 5 },
+            { "size": "XL", "stock_qty": 3 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-5",
+      "sku": "SW-KNIT-05",
+      "slug": "chunky-knit-crewneck-sweater",
+      "category_id": "sweaters",
+      "gender": "women",
+      "name_uz": "Qalin To'qilgan Crewneck Sviter",
+      "name_ru": "Вязаный Свитер Фактурной Вязки",
+      "description_uz": "Yumshoq alpaka aralashmali ipdan to'qilgan issiq va nafis sviter. Sovuq kunlarda shinamlik bag'ishlaydi.",
+      "description_ru": "Теплый объемный джемпер с добавлением альпаки. Мягкий, приятный к телу и очень уютный.",
+      "base_price": 540000,
+      "discount_price": 470000,
+      "rating": 4.9,
+      "review_count": 44,
+      "badge": "sale",
+      "is_new": false,
+      "is_bestseller": true,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-5-1",
+          "color_name_uz": "Krem Fil Suyagi",
+          "color_name_ru": "Кремовый Экру",
+          "color_hex": "#EFEAE1",
+          "sizes": [
+            { "size": "XS", "stock_qty": 4 },
+            { "size": "S", "stock_qty": 8 },
+            { "size": "M", "stock_qty": 10 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80"
+          ]
+        },
+        {
+          "id": "var-5-2",
+          "color_name_uz": "Terracotta",
+          "color_name_ru": "Терракотовый",
+          "color_hex": "#B85D43",
+          "sizes": [
+            { "size": "S", "stock_qty": 6 },
+            { "size": "M", "stock_qty": 5 },
+            { "size": "L", "stock_qty": 2 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-6",
+      "sku": "JK-TRN-06",
+      "slug": "minimal-belted-trench-coat",
+      "category_id": "jackets",
+      "gender": "women",
+      "name_uz": "Klassik Kamarli Trench Palto",
+      "name_ru": "Тренч Миди с Поясом",
+      "description_uz": "Suv o'tkazmaydigan zich gabardin matosi, keng yoqa va qulay kamar bilan jihozlangan premium ayollar trench paltosi.",
+      "description_ru": "Двубортный тренчкот из водоотталкивающего хлопка с поясом и штормовым воротником.",
+      "base_price": 1150000,
+      "discount_price": null,
+      "rating": 4.9,
+      "review_count": 31,
+      "badge": "new",
+      "is_new": true,
+      "is_bestseller": false,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-6-1",
+          "color_name_uz": "Klassik Xaki / Bej",
+          "color_name_ru": "Классический Беж",
+          "color_hex": "#C2B299",
+          "sizes": [
+            { "size": "S", "stock_qty": 5 },
+            { "size": "M", "stock_qty": 6 },
+            { "size": "L", "stock_qty": 3 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-7",
+      "sku": "TS-STR-07",
+      "slug": "nautical-striped-longsleeve",
+      "category_id": "tshirts",
+      "gender": "unisex",
+      "name_uz": "Chiziqli Longsliv Futbolka",
+      "name_ru": "Лонгслив в Полоску Бретонка",
+      "description_uz": "Fransuzcha dengizchi uslubidagi gorizontal ingichka chiziqli longsliv. 100% nafas oluvchi organik paxta.",
+      "description_ru": "Классический лонгслив из органического хлопка с морской полоской. Универсальный базовый элемент.",
+      "base_price": 280000,
+      "discount_price": null,
+      "rating": 4.6,
+      "review_count": 18,
+      "badge": null,
+      "is_new": false,
+      "is_bestseller": false,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-7-1",
+          "color_name_uz": "Oq / To'q Ko'k Chiziqli",
+          "color_name_ru": "Белый / Синяя Полоска",
+          "color_hex": "#2E3B4E",
+          "sizes": [
+            { "size": "S", "stock_qty": 10 },
+            { "size": "M", "stock_qty": 12 },
+            { "size": "L", "stock_qty": 8 },
+            { "size": "XL", "stock_qty": 5 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1523381294911-8d3cead13475?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-8",
+      "sku": "PT-CARGO-08",
+      "slug": "urban-wide-cargo-pants",
+      "category_id": "pants",
+      "gender": "unisex",
+      "name_uz": "Keng Kargo Shim (Urban)",
+      "name_ru": "Брюки Карго Оверсайз Urban",
+      "description_uz": "Streetwear ixlosmandlari uchun ko'p cho'ntakli qulay ripstop kargo shim. Bel va pocha qismi regulyatorli.",
+      "description_ru": "Брюки карго широкого кроя из прочной ткани рипстоп с регулируемым низом штанин.",
+      "base_price": 480000,
+      "discount_price": 395000,
+      "rating": 4.8,
+      "review_count": 61,
+      "badge": "sale",
+      "is_new": false,
+      "is_bestseller": true,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-8-1",
+          "color_name_uz": "To'q Zaytun",
+          "color_name_ru": "Милитари Олива",
+          "color_hex": "#4B5320",
+          "sizes": [
+            { "size": "S", "stock_qty": 3 },
+            { "size": "M", "stock_qty": 7 },
+            { "size": "L", "stock_qty": 14 },
+            { "size": "XL", "stock_qty": 6 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1517445312882-bc9910d016b7?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80"
+          ]
+        },
+        {
+          "id": "var-8-2",
+          "color_name_uz": "Ko'mir Qora",
+          "color_name_ru": "Угольный Черный",
+          "color_hex": "#1F1F1F",
+          "sizes": [
+            { "size": "S", "stock_qty": 8 },
+            { "size": "M", "stock_qty": 11 },
+            { "size": "L", "stock_qty": 9 },
+            { "size": "XL", "stock_qty": 4 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1517445312882-bc9910d016b7?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-9",
+      "sku": "HD-ZIP-09",
+      "slug": "double-zip-cropped-hoodie",
+      "category_id": "hoodies",
+      "gender": "women",
+      "name_uz": "Ikki Tomonlama Zamokli Qisqa Xudi",
+      "name_ru": "Укороченный Худи на Двойной Молнии",
+      "description_uz": "Zamonaviy ikki tomonlama metall zamok va keng yengli qisqartirilgan uslubdagi ayollar xudisi.",
+      "description_ru": "Трендовый кроп-худи на реверсивной молнии из плотного футера трехнитки.",
+      "base_price": 420000,
+      "discount_price": null,
+      "rating": 4.7,
+      "review_count": 22,
+      "badge": "new",
+      "is_new": true,
+      "is_bestseller": false,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-9-1",
+          "color_name_uz": "Och Kulrang Melanj",
+          "color_name_ru": "Светло-серый Меланж",
+          "color_hex": "#D1D5DB",
+          "sizes": [
+            { "size": "XS", "stock_qty": 7 },
+            { "size": "S", "stock_qty": 10 },
+            { "size": "M", "stock_qty": 5 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-10",
+      "sku": "AC-CAP-10",
+      "slug": "washed-vintage-baseball-cap",
+      "category_id": "accessories",
+      "gender": "unisex",
+      "name_uz": "Vintage Yuvilgan Beysbol Kepkasi",
+      "name_ru": "Винтажная Кепка Washed Cotton",
+      "description_uz": "Yuvilgan vintage effektli paxta kepka, orqa qismida jez regulyator bilan ta'minlangan.",
+      "description_ru": "Кепка из вареного хлопка с латунной металлической застежкой и мягкой посадкой.",
+      "base_price": 160000,
+      "discount_price": 130000,
+      "rating": 4.9,
+      "review_count": 89,
+      "badge": "sale",
+      "is_new": false,
+      "is_bestseller": true,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-10-1",
+          "color_name_uz": "Yuvilgan To'q Yashil",
+          "color_name_ru": "Винтажный Хаки",
+          "color_hex": "#3A4D39",
+          "sizes": [
+            { "size": "ONE SIZE", "stock_qty": 25 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=800&q=80"
+          ]
+        },
+        {
+          "id": "var-10-2",
+          "color_name_uz": "Yuvilgan Qora",
+          "color_name_ru": "Винтажный Черный",
+          "color_hex": "#2B2B2B",
+          "sizes": [
+            { "size": "ONE SIZE", "stock_qty": 30 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-11",
+      "sku": "AC-TOTE-11",
+      "slug": "heavy-canvas-daily-tote-bag",
+      "category_id": "accessories",
+      "gender": "unisex",
+      "name_uz": "Qalin Kanvas Kundalik Shoper Sumka",
+      "name_ru": "Холщовая Сумка-Шопер Canvas",
+      "description_uz": "16 oz qalin mustahkam kanvas matosi, ichki cho'ntak va mustahkamlangan tutqichlar. 16 dyuymli noutbuk sig'adi.",
+      "description_ru": "Вместительный шопер из плотного канваса 16 oz с внутренним карманом на молнии.",
+      "base_price": 190000,
+      "discount_price": null,
+      "rating": 4.8,
+      "review_count": 45,
+      "badge": null,
+      "is_new": false,
+      "is_bestseller": false,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-11-1",
+          "color_name_uz": "Tabiiy Xom Paxta (Ekru)",
+          "color_name_ru": "Натуральный Хлопок",
+          "color_hex": "#ECE6DA",
+          "sizes": [
+            { "size": "ONE SIZE", "stock_qty": 40 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prod-12",
+      "sku": "JK-DNM-12",
+      "slug": "raw-selvedge-denim-jacket",
+      "category_id": "jackets",
+      "gender": "men",
+      "name_uz": "Klassik Qattiq Djinsi Kurtka",
+      "name_ru": "Джинсовая Куртка Selvedge Denim",
+      "description_uz": "Klassik yapon uslubidagi qattiq to'q ko'k rangli djinsi kurtka. Vaqt o'tishi bilan o'ziga xos chiroyli feyd hosil qiladi.",
+      "description_ru": "Куртка из плотного денима 14 унций. Аутентичный силуэт с металлическими болтами.",
+      "base_price": 720000,
+      "discount_price": 590000,
+      "rating": 4.9,
+      "review_count": 34,
+      "badge": "sale",
+      "is_new": false,
+      "is_bestseller": true,
+      "is_active": true,
+      "variants": [
+        {
+          "id": "var-12-1",
+          "color_name_uz": "To'q Indigo",
+          "color_name_ru": "Глубокий Индиго",
+          "color_hex": "#1B3050",
+          "sizes": [
+            { "size": "S", "stock_qty": 4 },
+            { "size": "M", "stock_qty": 9 },
+            { "size": "L", "stock_qty": 7 },
+            { "size": "XL", "stock_qty": 0 }
+          ],
+          "images": [
+            "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=800&q=80",
+            "https://images.unsplash.com/photo-1548883354-7622d03aca27?auto=format&fit=crop&w=800&q=80"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,128 @@ import { countActiveFilters } from '../src/filterService.js';
 import { wishlistService } from '../src/wishlistService.js';
 
 /**
- * Creates Home Page HTML string
+ * Creates Landing Home Page HTML string (#home)
+ * Distinct from the full Catalog view (#catalog): highlights hero editorial banner,
+ * featured/new arrivals, category shortcuts, and brand guarantees.
+ * @param {Object} props
+ * @param {Array} props.products - All active products
+ * @param {Array} props.categories - All categories
+ * @param {'uz' | 'ru'} props.lang - Active language
+ * @returns {string}
+ */
+export function createLandingPage({
+  products = [],
+  categories = [],
+  lang = 'uz'
+}) {
+  const isUz = lang === 'uz';
+
+  const featuredProducts = products
+    .filter(p => p.is_new || p.is_bestseller)
+    .slice(0, 4);
+  const displayProducts = featuredProducts.length > 0 ? featuredProducts : products.slice(0, 4);
+
+  const heroImage = '/hero-bag.png';
+  const heroAlt = 'ISLOMBEK ATELIER';
+
+  const showcaseCategories = categories.filter(c => c.id !== 'all' && c.id !== 'new').slice(0, 6);
+
+  const featuredHtml = displayProducts.map(prod => createProductCard({
+    product: prod,
+    lang,
+    isWishlisted: wishlistService.isWishlisted(prod.id)
+  })).join('');
+
+  return `
+    <div class="home-landing">
+      <!-- Editorial Hero -->
+      <section class="home-hero">
+        <div class="container">
+          <div class="home-hero-grid">
+            <div class="home-hero-content">
+              <span class="badge badge-outline">${t('heroBadge', lang)}</span>
+              <h1 class="home-hero-title">${t('heroTitle', lang)}</h1>
+              <p class="home-hero-desc">${t('brandBio', lang)}</p>
+              <div class="home-hero-actions">
+                <button type="button" class="btn btn-primary" data-route="catalog">
+                  ${t('heroCtaCatalog', lang)}
+                  ${Icons.arrowRight(16)}
+                </button>
+                <button type="button" class="btn btn-outline" data-route="branches">
+                  ${t('heroCtaBranches', lang)}
+                </button>
+              </div>
+            </div>
+            ${heroImage ? `
+              <div class="home-hero-media">
+                <img src="${heroImage}" alt="${heroAlt}" loading="eager" />
+              </div>
+            ` : ''}
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured / New Arrivals -->
+      <section class="home-section">
+        <div class="container">
+          <div class="home-section-header">
+            <h2>${t('featuredTitle', lang)}</h2>
+            <button type="button" class="btn btn-outline btn-sm" data-route="catalog">
+              ${t('viewAllCatalog', lang)}
+              ${Icons.arrowRight(14)}
+            </button>
+          </div>
+          <div class="product-grid" id="home-featured-grid">
+            ${featuredHtml}
+          </div>
+        </div>
+      </section>
+
+      <!-- Category Shortcuts -->
+      <section class="home-section">
+        <div class="container">
+          <div class="home-section-header">
+            <h2>${t('shopByCategory', lang)}</h2>
+          </div>
+          <div class="home-category-grid">
+            ${showcaseCategories.map(cat => `
+              <button type="button" class="home-category-card" data-category="${cat.id}">
+                <span class="home-category-name">${isUz ? cat.name_uz : cat.name_ru}</span>
+                ${Icons.arrowRight(16)}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      </section>
+
+      <!-- Brand Guarantees -->
+      <section class="home-section">
+        <div class="container">
+          <div class="home-guarantees-grid">
+            <div class="home-guarantee-card">
+              <div class="home-guarantee-icon">${Icons.check(20)}</div>
+              <h3>${t('guaranteeDeliveryTitle', lang)}</h3>
+              <p>${t('guaranteeDeliveryDesc', lang)}</p>
+            </div>
+            <div class="home-guarantee-card">
+              <div class="home-guarantee-icon">${Icons.check(20)}</div>
+              <h3>${t('guaranteeExchangeTitle', lang)}</h3>
+              <p>${t('guaranteeExchangeDesc', lang)}</p>
+            </div>
+            <div class="home-guarantee-card">
+              <div class="home-guarantee-icon">${Icons.mapPin(20)}</div>
+              <h3>${t('guaranteeStoresTitle', lang)}</h3>
+              <p>${t('guaranteeStoresDesc', lang)}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  `;
+}
+
+/**
+ * Creates Catalog Page HTML string (#catalog)
  * @param {Object} props
  * @param {Array} props.products - Already filtered and sorted products
  * @param {Array} props.categories - All categories

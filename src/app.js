@@ -19,7 +19,7 @@ import {
 } from './filterService.js';
 import { createHeader } from '../components/Header.js';
 import { createFooter } from '../components/Footer.js';
-import { createHomePage } from '../pages/HomePage.js';
+import { createLandingPage, createHomePage } from '../pages/HomePage.js';
 import { createPDPPage } from '../pages/PDPPage.js';
 import { createBranchesPage } from '../pages/BranchesPage.js';
 import { createAdminLoginView, createAdminDashboardView } from '../pages/AdminPage.js';
@@ -827,7 +827,13 @@ export function renderApp() {
 
   let mainContentHtml = '';
 
-  if (state.currentRoute === 'home' || state.currentRoute === 'catalog') {
+  if (state.currentRoute === 'home') {
+    mainContentHtml = createLandingPage({
+      products: allProducts,
+      categories: allCategories,
+      lang: state.lang
+    });
+  } else if (state.currentRoute === 'catalog') {
     const filteredProducts = filterAndSortProducts(allProducts, state.filterCriteria, state.lang);
     mainContentHtml = createHomePage({
       products: filteredProducts,
@@ -866,7 +872,7 @@ export function renderApp() {
             ${t('brandBio', state.lang)}
           </p>
           <div style="margin-top: 32px;">
-            <button class="btn btn-primary" data-route="home">${isUz ? 'Katalogga qaytish' : 'В каталог'}</button>
+            <button class="btn btn-primary" data-route="catalog">${isUz ? 'Katalogga o‘tish' : 'В каталог'}</button>
           </div>
         </div>
       </div>
@@ -946,8 +952,9 @@ function bindAppEventListeners() {
 
   // Search button in header
   document.getElementById('header-search-btn')?.addEventListener('click', () => {
-    if (state.currentRoute !== 'home' && state.currentRoute !== 'catalog') {
-      state.currentRoute = 'home';
+    if (state.currentRoute !== 'catalog') {
+      state.currentRoute = 'catalog';
+      window.location.hash = 'catalog';
       renderApp();
     }
     const input = document.getElementById('catalog-search-input');
@@ -971,14 +978,59 @@ function bindAppEventListeners() {
       e.preventDefault();
       state.filterCriteria.category = e.currentTarget.dataset.category;
       state.tempFilterCriteria.category = e.currentTarget.dataset.category;
-      state.currentRoute = 'home';
+      state.currentRoute = 'catalog';
+      window.location.hash = 'catalog';
       window.scrollTo({ top: 0, behavior: 'smooth' });
       renderApp();
     });
   });
 
-  // --- Home Page ---
-  if (state.currentRoute === 'home' || state.currentRoute === 'catalog') {
+  const bindProductGridInteractions = (gridEl) => {
+    if (!gridEl) return;
+    initProductCardInteractions(gridEl, {
+      products: allProducts,
+      lang: state.lang,
+      onQuickAdd: handleQuickAddModal,
+      onToggleWishlist: (prodId) => {
+        const isAdded = wishlistService.toggle(prodId);
+        toast.show({
+          message: isAdded ? t('wishlistAdded', state.lang) : t('wishlistRemoved', state.lang),
+          type: isAdded ? 'rating' : 'success'
+        });
+        return isAdded;
+      },
+      onSelectProduct: (product) => {
+        state.selectedProductId = product.id;
+        state.pdpState.activeVariantIndex = 0;
+        state.pdpState.activeImageIndex = 0;
+        state.pdpState.selectedSize = null;
+        state.pdpState.quantity = 1;
+        state.currentRoute = 'pdp';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        renderApp();
+      }
+    });
+  };
+
+  // --- Home Landing Page ---
+  if (state.currentRoute === 'home') {
+    bindProductGridInteractions(document.getElementById('home-featured-grid'));
+
+    root.querySelectorAll('.home-category-card[data-category]').forEach(card => {
+      card.addEventListener('click', (e) => {
+        const catId = e.currentTarget.dataset.category;
+        state.filterCriteria.category = catId;
+        state.tempFilterCriteria.category = catId;
+        state.currentRoute = 'catalog';
+        window.location.hash = 'catalog';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        renderApp();
+      });
+    });
+  }
+
+  // --- Catalog Page ---
+  if (state.currentRoute === 'catalog') {
     root.querySelectorAll('.category-tab-btn').forEach(tab => {
       tab.addEventListener('click', (e) => {
         const catId = e.currentTarget.dataset.categoryId;
@@ -1061,32 +1113,7 @@ function bindAppEventListeners() {
       renderApp();
     });
 
-    const homeGrid = document.getElementById('home-product-grid');
-    if (homeGrid) {
-      initProductCardInteractions(homeGrid, {
-        products: allProducts,
-        lang: state.lang,
-        onQuickAdd: handleQuickAddModal,
-        onToggleWishlist: (prodId) => {
-          const isAdded = wishlistService.toggle(prodId);
-          toast.show({
-            message: isAdded ? t('wishlistAdded', state.lang) : t('wishlistRemoved', state.lang),
-            type: isAdded ? 'rating' : 'success'
-          });
-          return isAdded;
-        },
-        onSelectProduct: (product) => {
-          state.selectedProductId = product.id;
-          state.pdpState.activeVariantIndex = 0;
-          state.pdpState.activeImageIndex = 0;
-          state.pdpState.selectedSize = null;
-          state.pdpState.quantity = 1;
-          state.currentRoute = 'pdp';
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-          renderApp();
-        }
-      });
-    }
+    bindProductGridInteractions(document.getElementById('home-product-grid'));
   }
 
   // --- PDP Page ---

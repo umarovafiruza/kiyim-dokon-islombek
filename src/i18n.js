@@ -146,7 +146,22 @@ export const translations = {
     itemAddedToCart: 'Mahsulot savatchaga qo‘shildi',
     wishlistAdded: 'Sevimlilarga saqlandi',
     wishlistRemoved: 'Sevimlilardan o‘chirildi',
-    viewCart: 'Savatchani ko‘rish'
+    viewCart: 'Savatchani ko‘rish',
+
+    // Home Landing Page
+    heroBadge: 'YANGI KOLLEKSIYA · 2026',
+    heroTitle: 'Minimalizm. Erkin bichim. Mukammal mato.',
+    heroCtaCatalog: 'Katalogga o‘tish',
+    heroCtaBranches: 'Filiallarimiz',
+    featuredTitle: 'Tanlangan va yangi modellar',
+    viewAllCatalog: 'Barchasini ko‘rish',
+    shopByCategory: 'Kategoriyalar bo‘yicha',
+    guaranteeDeliveryTitle: 'Tezkor yetkazib berish',
+    guaranteeDeliveryDesc: 'Toshkent bo‘ylab 24 soat ichida, viloyatlarga 2–3 kunda.',
+    guaranteeExchangeTitle: '14 kunlik almashtirish',
+    guaranteeExchangeDesc: 'O‘lcham mos kelmasa, 14 kun ichida bepul almashtirib beramiz.',
+    guaranteeStoresTitle: 'Oflayn do‘konlar',
+    guaranteeStoresDesc: 'Toshkentdagi 3 ta filialimizda kiyib ko‘rib xarid qiling.'
   },
   ru: {
     // Brand
@@ -292,7 +307,22 @@ export const translations = {
     itemAddedToCart: 'Товар добавлен в корзину',
     wishlistAdded: 'Добавлено в избранное',
     wishlistRemoved: 'Удалено из избранного',
-    viewCart: 'Открыть корзину'
+    viewCart: 'Открыть корзину',
+
+    // Home Landing Page
+    heroBadge: 'НОВАЯ КОЛЛЕКЦИЯ · 2026',
+    heroTitle: 'Минимализм. Свободный крой. Плотные ткани.',
+    heroCtaCatalog: 'Перейти в каталог',
+    heroCtaBranches: 'Наши филиалы',
+    featuredTitle: 'Избранные и новые модели',
+    viewAllCatalog: 'Смотреть всё',
+    shopByCategory: 'По категориям',
+    guaranteeDeliveryTitle: 'Быстрая доставка',
+    guaranteeDeliveryDesc: 'По Ташкенту за 24 часа, по регионам за 2–3 дня.',
+    guaranteeExchangeTitle: 'Обмен за 14 дней',
+    guaranteeExchangeDesc: 'Бесплатный обмен размера в течение 14 дней после покупки.',
+    guaranteeStoresTitle: 'Офлайн-магазины',
+    guaranteeStoresDesc: 'Примерка и покупка в 3 филиалах в Ташкенте.'
   }
 };
 

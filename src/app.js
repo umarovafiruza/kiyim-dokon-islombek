@@ -1468,6 +1468,9 @@ function bindAppEventListeners() {
       tgBtn.onclick = () => {
         const tgUrl = getTelegramShareUrl(state.lastCompletedOrder, state.lang);
         window.open(tgUrl, '_blank');
+        tgBtn.textContent = state.lang === 'ru' ? 'Отправлено!' : 'Yuborildi!';
+        tgBtn.style.color = 'var(--status-success)';
+        tgBtn.style.borderColor = 'var(--status-success)';
       };
     }
   }

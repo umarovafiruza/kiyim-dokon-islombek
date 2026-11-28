@@ -355,28 +355,28 @@ export function createOrderSuccessPage({ order, lang = 'uz' }) {
           </p>
 
           <!-- Order Details Card -->
-          <div style="background-color: var(--bg-surface-elevated); border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 20px; margin-block: 28px; text-align: left; font-size: 14px;">
-            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--border-light); padding-bottom: 10px; margin-bottom: 10px;">
+          <div style="background-color: var(--bg-surface-elevated); border: 1px solid var(--border-light); border-radius: var(--radius-sm); padding: 16px; margin-block: 24px; text-align: left; font-size: 14px;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; border-bottom: 1px solid var(--border-light); padding-bottom: 10px; margin-bottom: 10px;">
               <span style="color: var(--text-secondary);">${t('orderNumber', lang)}</span>
               <strong style="font-family: monospace; font-size: 15px;">${order.order_number}</strong>
             </div>
 
-            <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin-bottom: 8px;">
               <span style="color: var(--text-secondary);">${isUz ? 'Mijoz:' : 'Клиент:'}</span>
-              <span style="font-weight: 600;">${order.customer_name} (${order.customer_phone})</span>
+              <span style="font-weight: 600; word-break: break-word;">${order.customer_name} (${order.customer_phone})</span>
             </div>
 
-            <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin-bottom: 8px;">
               <span style="color: var(--text-secondary);">${isUz ? 'Yetkazib berish:' : 'Доставка:'}</span>
               <span>${order.delivery_type === 'delivery' ? (isUz ? 'Kuryer orqali' : 'Курьером') : (isUz ? 'Filialdan olib ketish' : 'Самовывоз')}</span>
             </div>
 
-            <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; margin-bottom: 8px;">
               <span style="color: var(--text-secondary);">${isUz ? 'To‘lov usuli:' : 'Способ оплаты:'}</span>
               <span class="badge badge-outline">${order.payment_method.toUpperCase()} (${order.payment_status === 'paid' ? (isUz ? 'To‘langan' : 'Оплачено') : (isUz ? 'Kutilmoqda' : 'В ожидании')})</span>
             </div>
 
-            <div style="display: flex; justify-content: space-between; border-top: 1px solid var(--border-light); padding-top: 10px; margin-top: 10px; font-weight: 700; font-size: 16px;">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; border-top: 1px solid var(--border-light); padding-top: 10px; margin-top: 10px; font-weight: 700; font-size: 16px;">
               <span>${t('totalAmount', lang)}</span>
               <span>${formatPrice(order.total_amount, lang)}</span>
             </div>

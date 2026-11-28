@@ -416,11 +416,11 @@ function updateFilterDrawerUI() {
       </div>
     `,
     footerHtml: `
-      <div style="display: flex; gap: 10px;">
-        <button type="button" class="btn btn-outline" id="filter-reset-action-btn" style="flex: 1;">
+      <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+        <button type="button" class="btn btn-outline" id="filter-reset-action-btn" style="flex: 1 1 130px; padding: 12px 14px; font-size: 13px; white-space: normal; text-align: center;">
           ${t('clearAllFilters', state.lang)}
         </button>
-        <button type="button" class="btn btn-primary" id="filter-apply-action-btn" style="flex: 2;">
+        <button type="button" class="btn btn-primary" id="filter-apply-action-btn" style="flex: 2 1 170px; padding: 12px 14px; font-size: 13px; white-space: normal; text-align: center;">
           ${t('showResults', state.lang)} (${filteredCount})
         </button>
       </div>

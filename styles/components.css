@@ -490,8 +490,16 @@
   z-index: calc(var(--z-drawer) + 1);
   display: flex;
   flex-direction: column;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
   box-shadow: var(--shadow-drawer);
-  transition: transform var(--transition-smooth);
+  transition: transform var(--transition-smooth), visibility var(--transition-smooth);
+}
+
+.drawer-panel.is-open {
+  visibility: visible;
+  pointer-events: auto;
 }
 
 /* Right Drawer (e.g., Cart Drawer) */

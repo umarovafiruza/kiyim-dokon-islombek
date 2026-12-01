@@ -829,7 +829,7 @@
 
 .home-hero-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
+  grid-template-columns: 1fr;
   align-items: center;
   gap: 48px;
 }

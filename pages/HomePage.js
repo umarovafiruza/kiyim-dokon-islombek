@@ -26,9 +26,6 @@ export function createLandingPage({
     .slice(0, 4);
   const displayProducts = featuredProducts.length > 0 ? featuredProducts : products.slice(0, 4);
 
-  const heroImage = '/hero-bag.png';
-  const heroAlt = 'ISLOMBEK ATELIER';
-
   const showcaseCategories = categories.filter(c => c.id !== 'all' && c.id !== 'new').slice(0, 6);
 
   const featuredHtml = displayProducts.map(prod => createProductCard({
@@ -57,11 +54,6 @@ export function createLandingPage({
                 </button>
               </div>
             </div>
-            ${heroImage ? `
-              <div class="home-hero-media">
-                <img src="${heroImage}" alt="${heroAlt}" loading="eager" />
-              </div>
-            ` : ''}
           </div>
         </div>
       </section>
